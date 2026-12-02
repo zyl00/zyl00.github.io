@@ -108,6 +108,7 @@ redirect_from:
         <div class="pub-links">
           <a href="/pdf/RadarGPT_GC2026.pdf"><i class="fas fa-file-pdf"></i> PDF</a>
           <a href="/pdf/A0_RadarGPT_poster_final.pdf"><i class="fas fa-image"></i> Poster</a>
+          <a href="/pdf/RadarGPT_poster_final.pptx"><i class="fas fa-file-powerpoint"></i> Editable Poster</a>
           <a href="/pdf/RadarGPT_ppt_final.pptx"><i class="fas fa-file-powerpoint"></i> Slide</a>
         </div>
       </div>
