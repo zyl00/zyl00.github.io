@@ -105,7 +105,11 @@ redirect_from:
         <div class="pub-venue">IEEE GLOBECOM</div>
         <p class="pub-title">RadarGPT: Contact-free Cardiac Diagnosis Based on mmWave Radar and LLM</p>
         <p class="pub-authors"><strong>Y. Zhang</strong>, J. Wang, Z. Lv, X. Li*, Y. Sun.</p>
-        <div class="pub-links"><a href="/pdf/RadarGPT_GC2026.pdf"><i class="fas fa-file-pdf"></i> PDF</a></div>
+        <div class="pub-links">
+          <a href="/pdf/RadarGPT_GC2026.pdf"><i class="fas fa-file-pdf"></i> PDF</a>
+          <a href="/pdf/A0_RadarGPT_poster_final.pdf"><i class="fas fa-image"></i> Poster</a>
+          <a href="/pdf/RadarGPT_ppt_final.pptx"><i class="fas fa-file-powerpoint"></i> Slide</a>
+        </div>
       </div>
     </article>
 
