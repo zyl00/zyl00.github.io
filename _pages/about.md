@@ -27,7 +27,6 @@ redirect_from:
   <div class="hero-actions">
     <a class="btn-primary" href="mailto:zhangyul@mail.dlut.edu.cn"><i class="fas fa-envelope"></i> Email Me</a>
     <a class="btn-soft" href="https://scholar.google.com/citations?user=wPD-57wAAAAJ&amp;hl=zh-CN"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
-    <!-- <a class="btn-soft" href="/pdf/resume_YLZh_2027.pdf"><i class="fas fa-file-pdf"></i> Download CV</a> -->
   </div>
 </section>
 
